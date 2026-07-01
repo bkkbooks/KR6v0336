@@ -1,0 +1,168 @@
+canonical_identifier: bkk:krp/KR6v0336/B/v1
+canonical_location: https://kanripo.org/bkk/KR6v0336/B/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 集量論釋略抄
+  identifiers:
+    krp: KR6v0336
+    cbeta: B09n0037
+    cbeta_old_id: B09n0037
+    authorityid: CA0006121
+    json_key: B0037
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B09/B09n0037.xml
+    old_id: B09n0037
+  edition:
+    short: B
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0336_000-B.yaml, hash: 'sha256:b8837cb5cebc928cb067bd40630571c43a80ec8ff0ca6de6854ceeffff2e459c'}
+  - {seq: 1, filename: KR6v0336_001-B.yaml, hash: 'sha256:2a9139a8888648fb1fceda3e4267656643a4d6067663f6e8ab948a7b83a40647'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0336_000-B.markers.yaml, hash: 'sha256:0e470f7a468e8fe719169a5f32587912aefaa793b5e8b0e570ef4639255d1859'}
+  - {seq: 1, role: markers, filename: assets/KR6v0336_001-B.markers.yaml, hash: 'sha256:a4fdd70be6df39ea6487d28ddac970b679700516ac22148082053e65ca11c3e6'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0336_B_001-juan-start
+    span:
+    - body
+    - 0
+    - 17072
+  label: 集量論釋略抄
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0336_B_001-mulu-1
+    span:
+    - body
+    - 550
+    - 550
+  label: 集量論本科段
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0336_B_001-mulu-2
+    span:
+    - body
+    - 1059
+    - 1059
+  label: 現量品第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0336_B_001-mulu-3
+    span:
+    - body
+    - 2303
+    - 2303
+  label: 為自比量品第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0336_B_001-mulu-4
+    span:
+    - body
+    - 3890
+    - 3890
+  label: 為他比量品第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0336_B_001-mulu-5
+    span:
+    - body
+    - 6885
+    - 6885
+  label: 觀喻似喻品第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0336_B_001-mulu-6
+    span:
+    - body
+    - 8334
+    - 8334
+  label: 觀遮詮品第五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0336_B_001-mulu-7
+    span:
+    - body
+    - 8603
+    - 8603
+  label: 觀過類品第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0336_B_001-mulu-8
+    span:
+    - body
+    - 12165
+    - 12165
+  label: 附錄集量所破義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0336_B_001-mulu-9
+    span:
+    - body
+    - 12393
+    - 12393
+  label: 一成質難論之說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0336_B_001-mulu-10
+    span:
+    - body
+    - 13414
+    - 13414
+  label: 二正理論者之說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0336_B_001-mulu-11
+    span:
+    - body
+    - 14809
+    - 14809
+  label: 三勝論者之說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0336_B_001-mulu-12
+    span:
+    - body
+    - 16029
+    - 16029
+  label: 四數論者之說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0336_B_001-mulu-13
+    span:
+    - body
+    - 16686
+    - 16686
+  label: 五彌曼薩論者之說
+  type: mulu
+  level: 1
+hash: sha256:5dc2349660bc69fc12015b5d2207a41545b447ebc326505460801a3775edea4e
