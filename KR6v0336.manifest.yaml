@@ -19,9 +19,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0336_000.yaml, hash: 'sha256:b8837cb5cebc928cb067bd40630571c43a80ec8ff0ca6de6854ceeffff2e459c'}
-  - {seq: 1, filename: KR6v0336_001.yaml, hash: 'sha256:8e980fad8ffd40080df88df1083db5396bfb453cf6afdd63c378033315e46009'}
+  - {seq: 1, filename: KR6v0336_001.yaml, hash: 'sha256:2a9139a8888648fb1fceda3e4267656643a4d6067663f6e8ab948a7b83a40647'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0336_001.markers.yaml, hash: 'sha256:a1666d784e5652b4191ac8a1a16e2ddf2cbfb556633c4d395e5be01c72e0c576'}
+  - {seq: 0, role: markers, filename: assets/KR6v0336_000.markers.yaml, hash: 'sha256:b9e3d5a2f072b8dd718a944a791ab6de01c2017df15c402a99ac203a7f3b3d6a'}
+  - {seq: 1, role: markers, filename: assets/KR6v0336_001.markers.yaml, hash: 'sha256:e1428d83d3bcc7b63f8575f2d1a7c965b60f75cc09a3503b609740188263229c'}
 table_of_contents:
 - ref:
     seq: 1
@@ -163,7 +164,4 @@ table_of_contents:
   label: 五彌曼薩論者之說
   type: mulu
   level: 1
-hash: sha256:c969bce41bbb34430f0faa9a0569d53d893f9a04d88f3156cd96e4d4cb463613
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:41f81b0bdeae5acac5930605e16fa7330eab42e3e8d5dadaf58ab5229c1592ca
